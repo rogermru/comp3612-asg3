@@ -1,4 +1,3 @@
-
 const provider = require('./data-provider.js')
 const artists = provider.artists_data
 const galleries = provider.galleries_data
@@ -20,12 +19,12 @@ const handleArtistCountry = (artists,app) => {
         const matches = artists.filter(a => country ===
             a.Nationality.toLowerCase());
 
-        if(matches.length >0 )
+        if(matches.length > 0)
         {
             resp.json(matches);
         }
         else{
-            resp.json(jsonMessage(`No artist for ${country}found`));
+            resp.json(jsonMessage(`No artist for ${country} found`));
         }
     })
 }
@@ -39,14 +38,14 @@ const handleGalleriesCountry = (galleries,app) => {
         const country = req.params.country.toLowerCase();
 
         const matches = galleries.filter(g => country ===
-            g.Nationality.toLowerCase());
+            g.GalleryCountry.toLowerCase());
 
             if(matches.length >0 )
             {
                 resp.json(matches);
             }
             else{
-                resp.json(jsonMessage(`No gallery for ${country}found`));
+                resp.json(jsonMessage(`No gallery for ${country} found`));
             }
     })
 
@@ -169,6 +168,7 @@ const handlePaintingsColor = (paintings,app) => {
 
     })
 }
+
 module.exports = {
     handleAllArtists,
     handleArtistCountry,
