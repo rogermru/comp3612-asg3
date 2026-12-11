@@ -23,7 +23,7 @@ router.handlePaintingsTitle(paintings,app)
 router.handlePaintingsColor(paintings,app)
 
 
-let port = process.env.PORT || 10000;
+let port = process.env.PORT;
 app.listen(port, () => {
     console.log("Server running at port = " + port)
 })
