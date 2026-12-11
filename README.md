@@ -11,6 +11,10 @@ This assignment creates an api for artists, galleries and paintings data.
 
 **Render** - for deployment
 
+## API EndPoints
+
+| API Endpoint | Description |
+
 ## Text Links
 
 - https://comp3612-asg3-roger.onrender.com/api/paintings
