@@ -21,10 +21,9 @@ This assignment creates an api for artists, galleries and paintings data.
 | /api/painting/artist/id | Returns JSON for the paintings whose artist id matches the provided artist id. |
 | /api/painting/year/min/max | Returns all paintings whose yearOfWork field is between the two supplied values.|
 | /api/painting/title/text |  Returns JSON for the paintings whose title contains (somewhere) the provided text. This search should be case insensitive. |
-| /api/painting/color/name | Returns JSON for the paintings that have a color that matches the provided hex value. Each painting has a dominantColors array with the six most common colors in the painting; each of these color values
-comes with a property named name that contains
+| /api/painting/color/name | Returns JSON for the paintings that have a color that matches the provided hex value. Each painting has a dominantColors array with the six most common colors in the painting; each of these color values comes with a property named name that contains
 the name for that color. This should be case
-insensitive. |
+insensitive. 
 | /api/artists | Returns JSON for all artists |
 | /api/artists/country | Returns JSON for all artists from the specified country. This should be case insensitive. |
 | /api/galleries Returns | JSON for all galleries |
