@@ -1,6 +1,6 @@
 # comp3612-asg3
 
-#Overview
+## Overview
 This assignment creates an api for artists, galleries and paintings data
 
 
