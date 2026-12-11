@@ -24,7 +24,7 @@ This assignment creates an api for artists, galleries and paintings data.
 | /api/painting/color/name | Returns JSON for the paintings that have a color that matches the provided hex value. Each painting has a dominantColors array with the six most common colors in the painting; each of these color values comes with a property named name that contains the name for that color. This should be case insensitive. |
 | /api/artists | Returns JSON for all artists |
 | /api/artists/country | Returns JSON for all artists from the specified country. This should be case insensitive. |
-| /api/galleries Returns | JSON for all galleries |
+| /api/galleries | Returns JSON for all galleries |
 | /api/galleries/country | Returns JSON for all galleries from the specified country. This should be case insensitive. |
 
 ## Text Links
